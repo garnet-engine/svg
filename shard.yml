@@ -5,6 +5,8 @@ license: MIT
 description: SVG format adapters for Garnet vector primitives
 dependencies:
   garnet-vector:
-    path: ../vector
+    github: garnet-engine/vector
+    branch: main
   garnet-content:
-    path: ../content
+    github: garnet-engine/content
+    branch: main
