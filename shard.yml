@@ -1,0 +1,10 @@
+name: garnet-svg
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: SVG format adapters for Garnet vector primitives
+dependencies:
+  garnet-vector:
+    path: ../vector
+  garnet-content:
+    path: ../content
